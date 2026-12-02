@@ -17,6 +17,16 @@
       }
     },
     {
+      "name": "partex",
+      "description": "Drive a self-hosted partex pentest tenant over MCP: authorization-first, scope-bound API reconnaissance and attack-surface methodology. The MCP is self-hosted and added separately; the plugin ships the operator skills only.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/prajvis/pArtex.git",
+        "path": "partex-plugin",
+        "ref": "main"
+      }
+    },
+    {
       "name": "photocraft",
       "description": "Edit images headlessly with PhotoCraft, an open-source Photoshop-style editor: crop, adjustments, filters, layers, masks, compositing and PSD export.",
       "source": {
